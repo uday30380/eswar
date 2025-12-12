@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+    .font-heading {
+        font-family: 'Trajan Pro', serif;
+    }
+
+    .font-body {
+        font-family: 'Trajan Pro', serif;
+    }
+
+    :lang(te) .font-heading,
+    :lang(te) .font-body,
+    :lang(te) body,
+    :lang(te) h1,
+    :lang(te) h2,
+    :lang(te) h3,
+    :lang(te) h4,
+    :lang(te) h5,
+    :lang(te) h6,
+    :lang(te) p,
+    :lang(te) span,
+    :lang(te) div,
+    :lang(te) a,
+    :lang(te) button,
+    :lang(te) input,
+    :lang(te) select,
+    :lang(te) textarea,
+    :lang(te) li {
+        font-family: 'Noto Sans Telugu', sans-serif !important;
+    }
+
+    .text-gold {
+        color: #C89B45;
+    }
+
+    .bg-black-900 {
+        background-color: #0a0a0a;
+    }
+
+    .animate-fade-in-up {
+        animation: fadeInUp 0.8s ease-out forwards;
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    .delay-300 {
+        animation-delay: 0.3s;
+    }
+
+    .delay-500 {
+        animation-delay: 0.5s;
+    }
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,61 @@
+/* Base Typography */
+html {
+    font-family: var(--font-body), Roboto, system-ui, -apple-system, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--font-heading), var(--font-subheading), serif;
+    color: var(--text);
+    margin: 0;
+    letter-spacing: -0.02em;
+}
+
+p,
+label,
+input,
+button {
+    font-family: var(--font-body), "Noto Sans Telugu", sans-serif;
+}
+
+/* TELUGU FONT OVERRIDE */
+[lang="te"] {
+    font-family: var(--font-telugu), var(--font-body);
+}
+
+[lang="te"] h1,
+[lang="te"] h2,
+[lang="te"] h3 {
+    font-family: var(--font-telugu), var(--font-heading);
+    font-weight: 700;
+}
+
+/* Hero Typography */
+.hero-title {
+    font-size: 3rem;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+}
+
+@media(min-width: 768px) {
+    .hero-title {
+        font-size: 4.5rem;
+    }
+}
+
+.hero-subtitle {
+    color: var(--muted);
+    font-size: 1.25rem;
+    margin-bottom: 2.5rem;
+    max-width: 600px;
+    line-height: 1.6;
+}
